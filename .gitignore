@@ -1,0 +1,16 @@
+CardGame.exe
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.tlog
+*.exp
+*.lib
+*.iobj
+*.ipdb
+*.recipe
+*.FileListAbsolute.txt
+*.vcxproj.FileListAbsolute.txt
+release/CardGame/
+release/CardGame-v1.0-win32.zip
+screenshot.png
